@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "feat/issue-862-feat-mobile-campaign-push-notifications",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "feat/issue-862-feat-mobile-campaign-push-notifications": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "feat/issue-862-feat-mobile-campaign-push-notifications",
+    "origin"
+  ]
+}
